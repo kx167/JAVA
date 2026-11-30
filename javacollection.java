@@ -188,7 +188,12 @@ public class javacollection {
        // =====================================
        // 16. ISEMPTY() METHOD
        // ===================================== 
-       System.out.println("check is empty or not : "+Marks.isEmpty());     
+       System.out.println("check is empty or not : "+Marks.isEmpty()); 
+       // =====================================
+       // 17. INDEX OF() METHOD
+       // =====================================   
+       System.out.println("index of x element : "+list.indexOf(100));  
+       
 
 
     }
