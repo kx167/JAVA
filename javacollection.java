@@ -159,7 +159,7 @@ public class javacollection {
         // 14. CLONING / COPYING ARRAYLIST
         // =====================================
 
-        ArrayList<Integer> newlist = (ArrayList<Integer>)list.clone();
+        ArrayList<Integer> newlist = new ArrayList<>(list);
 
         System.out.println("\nOriginal List: " + list);
         System.out.println("Copied List: " + newlist);
