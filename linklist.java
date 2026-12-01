@@ -193,6 +193,10 @@ public class linklist {
        // 17. INDEX OF() METHOD
        // =====================================   
        System.out.println("index of x element : "+list.indexOf(100));  
+
+       list.addFirst(77);
+       list.addLast(88);
+       System.out.println("After adding first and last element : "+list);
        
 
 

@@ -193,8 +193,16 @@ public class javacollection {
        // 17. INDEX OF() METHOD
        // =====================================   
        System.out.println("index of x element : "+list.indexOf(100));  
-       
 
+       list.removeFirst();
+       System.out.println(list);
+       list.removeLast();
+       list.removeFirst();
+
+       list.remove(Integer.valueOf(0));
+       System.out.println(list);
+       
+       
 
     }
 }
