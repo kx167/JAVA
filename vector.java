@@ -4,6 +4,8 @@ public class vector{
         System.out.println("vector");
 
         Vector<Integer>vector=new Vector<>();
+        vector.add(10);
+        vector.add(20);
 
     }
 }
