@@ -202,6 +202,10 @@ public class javacollection {
        list.remove(Integer.valueOf(0));
        System.out.println(list);
        
+       list.addFirst(1);
+       System.out.println(list);
+       list.addLast(100);
+       System.out.println(list);
        
 
     }

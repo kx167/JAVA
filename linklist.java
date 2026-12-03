@@ -9,7 +9,7 @@ public class linklist {
         // 1. ARRAYLIST IMPLEMENTATION OF LIST
         // =====================================
 
-        List<Integer> list = new LinkedList<>();
+        LinkedList<Integer> list = new LinkedList<>();
 
         // Adding elements
         list.add(10);
@@ -32,7 +32,7 @@ public class linklist {
         // 3. ADDALL() METHOD
         // =====================================
 
-        List<Integer> list2 = new LinkedList<>();
+        LinkedList<Integer> list2 = new LinkedList<>();
 
         list2.add(101);
         list2.add(102);
@@ -198,7 +198,18 @@ public class linklist {
        list.addLast(88);
        System.out.println("After adding first and last element : "+list);
        
+       System.out.println("First element : "+list.getFirst());
+       System.out.println("Last element : "+list.getLast());
 
+       System.out.println("peek first element : "+list.peek());
 
+       System.out.println("polling a elemeent : " + list.poll());
+
+       System.out.println("After polling a element : "+list);
+
+       System.out.println(list.offer(99));
+
+       System.out.println("After offering a element : "+list);
+       
     }
 }
